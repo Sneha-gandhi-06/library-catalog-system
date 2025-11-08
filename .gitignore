@@ -1,0 +1,14 @@
+# Ignore build output
+target/
+*.class
+*.jar
+
+# Ignore IDE and OS junk
+*.log
+*.iml
+.idea/
+.vscode/
+.DS_Store
+
+# Maven backup
+*.swp
